@@ -1,0 +1,6 @@
+,Student_ID,Name,Maths,Science,English,Total,Average,result,Grade
+0,101,Amit,78,85,74,237,79.0,True,B
+1,102,Rahul,45,40,50,135,45.0,True,C
+2,103,Neha,89,92,88,269,89.66666666666667,True,A
+3,104,Priya,60,34,65,159,53.0,False,C
+4,105,Ankit,33,35,30,98,32.666666666666664,False,F
